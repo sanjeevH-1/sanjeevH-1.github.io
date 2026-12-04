@@ -264,6 +264,9 @@ main { position: relative; overflow-x: hidden; overflow-x: clip; }
 .project__link { margin-top: auto; padding-top: 24px; display: inline-flex; gap: 8px; font-weight: 600; align-self: flex-start; }
 .project__link span { transition: transform 0.3s var(--ease); }
 .project__link:hover span { transform: translateX(4px); }
+.project__links { margin-top: auto; padding-top: 24px; display: flex; gap: 24px; flex-wrap: wrap; }
+.project__links .project__link { margin-top: 0; padding-top: 0; }
+.project__note { margin-top: 10px; font-size: 0.85rem; color: var(--text-3); }
 .project__link.soon { color: var(--text-3); cursor: default; }
 .project__link.soon:hover span { transform: none; }
 .project--empty { border-style: dashed; background: rgba(255, 255, 255, 0.015); justify-content: flex-end; min-height: 240px; }
