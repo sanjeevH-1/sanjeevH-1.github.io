@@ -376,3 +376,15 @@ main { position: relative; overflow-x: hidden; overflow-x: clip; }
 .recog__list strong { font-weight: 600; letter-spacing: -0.01em; }
 .recog__list span { font-size: 14px; color: var(--text-2); line-height: 1.45; }
 #recognition::before { content: ""; position: absolute; z-index: -1; width: 520px; height: 520px; border-radius: 50%; filter: blur(90px); background: var(--accent-2); opacity: 0.1; top: 20%; left: -220px; }
+
+/* ---------- Phone fixes (layout only, look and animation unchanged) ---------- */
+@media (max-width: 560px) {
+  .hero { padding: 104px 0 120px; }          /* room so the scroll cue never sits on the buttons */
+  .status { font-size: 12px; }
+  .hero__actions .btn { flex: 1 1 140px; }    /* bigger, even tap targets */
+  .project__visual { height: 200px; }
+  .contact__value { font-size: 15px; }
+}
+@media (max-width: 380px) {
+  .nav__links li:nth-child(2) { display: none; }  /* very small phones: Work and Contact only */
+}
