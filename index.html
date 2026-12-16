@@ -216,6 +216,48 @@
         <div class="projects">
           <article class="card project reveal">
             <div class="project__visual" aria-hidden="true">
+              <div class="browser"><div class="browser__bar"><i></i><i></i><i></i></div><div class="browser__body"><b></b><b class="short"></b><b></b></div><div class="browser__cursor"></div></div>
+            </div>
+            <div class="project__body">
+              <p class="project__tag">AI agent · Browser</p>
+              <h3 class="project__title">Browser agent with live view</h3>
+              <p class="project__desc">
+                An AI agent that drives a real Chromium browser (new tabs, clicks, typing) from a typed task, streamed live to visitors at ~10 fps. Visitors can take control mid-task. Guardrails block logins, payments, data-sending forms and internal addresses, with per-IP rate limits and a shared Gemini quota guard.
+              </p>
+              <ul class="chips" role="list" aria-label="Stack">
+                <li>Python</li><li>Playwright</li><li>Gemini</li><li>WebSocket</li><li>Docker</li>
+              </ul>
+              <div class="project__links">
+                <a class="project__link" href="https://browser.129-225-78-215.sslip.io" target="_blank" rel="noopener">
+                  Live demo <span aria-hidden="true">→</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card project reveal">
+            <div class="project__visual" aria-hidden="true">
+              <div class="wave"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            </div>
+            <div class="project__body">
+              <p class="project__tag">AI agent · Voice</p>
+              <h3 class="project__title">AI voice receptionist</h3>
+              <p class="project__desc">
+                Real-time speech-to-speech receptionist that answers questions and books appointments in the browser, with a rules-engine fallback. Stress-tested with real-caller and chaos runs: 14/16 human and 14/15 chaos calls pass, median reply 1.8 s.
+              </p>
+              <ul class="chips" role="list" aria-label="Stack">
+                <li>Python</li><li>Gemini Live</li><li>Docker</li><li>Oracle Cloud</li>
+              </ul>
+              <div class="project__links">
+                <a class="project__link" href="https://voice.129-225-78-215.sslip.io" target="_blank" rel="noopener">
+                  Live demo <span aria-hidden="true">→</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card project reveal">
+            <div class="project__visual" aria-hidden="true">
               <div class="doc">
                 <i></i><i></i><i class="short"></i><i></i><i class="short"></i>
               </div>
@@ -237,26 +279,6 @@
                 </a>
               </div>
               <p class="project__note">Free hosting: first load can take about a minute.</p>
-            </div>
-          </article>
-
-          <article class="card project reveal">
-            <div class="project__visual" aria-hidden="true">
-              <div class="wave"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-            </div>
-            <div class="project__body">
-              <p class="project__tag">AI agent · Voice</p>
-              <h3 class="project__title">Voice receptionist</h3>
-              <p class="project__desc">
-                Answers calls for a demo dental clinic, finds free slots and books, moves or
-                cancels appointments. Self-hosted open-source speech and LiveKit, with Gemini as the brain.
-              </p>
-              <div class="project__links">
-                <a class="project__link" href="https://voice.129-225-78-215.sslip.io" target="_blank" rel="noopener">
-                  Live demo <span aria-hidden="true">→</span>
-                </a>
-              </div>
-              <p class="project__note">Works best in Chrome or Edge. Allow the microphone.</p>
             </div>
           </article>
         </div>
