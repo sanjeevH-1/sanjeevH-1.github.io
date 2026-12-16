@@ -507,3 +507,12 @@ body { font-size: 17px; background:
 .js .reveal { filter: none; transform: translateY(36px); }
 .js .reveal.is-in { transform: none; }
 @media (prefers-reduced-motion: reduce) { .project { transform: none; } .progress { display: none; } }
+
+/* ---------- Layout fixes from multi-size review ---------- */
+.cases { padding: 0; margin-left: 0; }                         /* <ol> default indent pushed case rows inward */
+.projects { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+@media (max-width: 899px) { .projects { grid-template-columns: 1fr; } }   /* no orphan third card on tablets */
+.contact { padding: clamp(28px, 5vw, 56px); }
+.contact__links { grid-template-columns: repeat(auto-fit, minmax(min(100%, 310px), 1fr)); }
+.contact__value { overflow-wrap: break-word; word-break: normal; }
+@media (max-width: 560px) { .hero__graph.is-ready { opacity: 0.1; } }    /* keep graph labels from competing with the name on phones */
