@@ -101,10 +101,10 @@
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
     };
     const pos = (n, t) => {
-      const cx = W * 0.64 + mx * 26 * n.z, cy = H * 0.53 + my * 20 * n.z;
+      const cx = W * 0.62 + mx * 26 * n.z, cy = H * 0.53 + my * 20 * n.z;
       if (n.core) return [cx, cy];
       const k = n.r / 0.89, ang = n.a + t * n.sp;
-      return [cx + Math.cos(ang) * W * 0.33 * k, cy + Math.sin(ang) * H * 0.34 * k];
+      return [cx + Math.cos(ang) * W * 0.29 * k, cy + Math.sin(ang) * H * 0.34 * k];
     };
     const frame = (now) => {
       const t = now / 1000;
