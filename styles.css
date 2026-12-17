@@ -510,8 +510,22 @@ body { font-size: 17px; background:
 
 /* ---------- Layout fixes from multi-size review ---------- */
 .cases { padding: 0; margin-left: 0; }                         /* <ol> default indent pushed case rows inward */
-.projects { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-@media (max-width: 899px) { .projects { grid-template-columns: 1fr; } }   /* no orphan third card on tablets */
+.projects { grid-template-columns: repeat(2, minmax(0, 1fr)); }   /* four projects: two by two, no orphan card */
+@media (max-width: 899px) { .projects { grid-template-columns: 1fr; } }
+
+/* software factory visual: four agents in a row, lighting up in turn, ending in a pull request */
+.factory { display: flex; align-items: center; gap: 0; }
+.factory i { width: 44px; height: 44px; border-radius: 12px; display: grid; place-items: center; font: 600 13px/1 ui-monospace, SFMono-Regular, Menlo, monospace; font-style: normal;
+  color: rgba(255,255,255,0.75); background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.18); animation: factory-step 5s var(--ease) infinite; }
+.factory i.pr { width: 52px; }
+.factory s { width: 16px; height: 2px; background: rgba(255,255,255,0.25); }
+.factory i:nth-of-type(2) { animation-delay: 1s; } .factory i:nth-of-type(3) { animation-delay: 2s; }
+.factory i:nth-of-type(4) { animation-delay: 3s; } .factory i:nth-of-type(5) { animation-delay: 4s; }
+.project:hover .factory i { border-color: rgba(255,255,255,0.35); }
+@keyframes factory-step { 0%, 24%, 100% { border-color: rgba(255,255,255,0.18); box-shadow: none; color: rgba(255,255,255,0.75); }
+  6%, 16% { border-color: var(--accent-2); box-shadow: 0 0 18px -2px var(--accent-2); color: #fff; } }
+@media (max-width: 380px) { .factory i { width: 38px; height: 38px; } .factory i.pr { width: 46px; } .factory s { width: 10px; } }
+@media (prefers-reduced-motion: reduce) { .factory i { animation: none; } }
 .contact { padding: clamp(28px, 5vw, 56px); }
 .contact__links { grid-template-columns: repeat(auto-fit, minmax(min(100%, 310px), 1fr)); }
 .contact__value { overflow-wrap: break-word; word-break: normal; }
